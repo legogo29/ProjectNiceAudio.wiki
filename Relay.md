@@ -9,8 +9,13 @@ Het antwoord is dus omvattender dan de beschrijving van het relais die opgenomen
 deze opdrachtomschrijving.
 
 Een relais is een op afstand bestuurbare elektronische schakelaar. In de relais onderscheidt men twee circuits; de control circuit en een load circuit. 
-Door een kleine stroom door de pin van de control circuit te laten lopen zal er een magnetisch veld ontstaan waardoor de load circuit ofwel opent ofwel sluit. Afhankelijk of de Relais Normal Open (NO) of Normal Closed (NC) is.
+Door een kleine stroom door de pin van de control circuit te laten lopen zal er een magnetisch veld ontstaan waardoor de load circuit ofwel opent ofwel sluit (figuur 1).
 
+![Relais](https://raw.githubusercontent.com/legogo29/ProjectNiceAudio/master/images/relais.png)
+
+Figuur 1 - De werking van de relais.
+
+In figuur 1 is ook te zien dat wanneer er geen stroom door de control circuit loopt (van pin 1 naar 4) de relais al gesloten is. Dit noemen we een Normally Closed(ND) relais. Als de schakelaar open zou zijn en er geen stroom loopt door de control circuit noemen we het een Normally Open (NO) relais
 
 ### Deelvraag 4
 
