@@ -1,5 +1,5 @@
 This page will describe how a relay works and how we can use it.
-https://screenshots.firefox.com/xFaYvRxZjtuqPd6r/www.circuitlab.com
+
 ### Deelvraag 3
 
 Hoe werkt een relais (een elektromechanische schakelaar)?
