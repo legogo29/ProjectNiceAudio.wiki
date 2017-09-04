@@ -2,7 +2,7 @@ This page will describe how a relay works and how we can use it.
 
 ### Deelvraag 3
 
-Hoe werkt een relais (een elektromechanische schakelaar)?
+> Hoe werkt een relais (een elektromechanische schakelaar)?
 Denk er bij deze deelvraag aan dat het gaat om het werkingsprincipe.  Het antwoord
 moet ervan getuigen dat je diep hebt gegraven om de precieze werking te doorgronden.
 Het antwoord is dus omvattender dan de beschrijving van het relais die opgenomen is in
@@ -19,7 +19,7 @@ In figuur 1 is ook te zien dat wanneer er geen stroom door de control circuit lo
 
 ### Deelvraag 4
 
-Op welke wijze kun je een relais aansturen met een microcontroller?
+>Op welke wijze kun je een relais aansturen met een microcontroller?
 Denk er bij deze deelvraag om dat je niet alleen spreekt over de hardware die nodig is
 om de schakelaar te activeren, maar dat je ook beschrijft
 waarom
