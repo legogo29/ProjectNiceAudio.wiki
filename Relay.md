@@ -8,6 +8,10 @@ moet ervan getuigen dat je diep hebt gegraven om de precieze werking te doorgron
 Het antwoord is dus omvattender dan de beschrijving van het relais die opgenomen is in
 deze opdrachtomschrijving.
 
+Een relais is een op afstand bestuurbare elektronische schakelaar. In de relais onderscheidt men twee circuits; de control circuit en een load circuit. 
+Door een kleine stroom door de pin van de control circuit te laten lopen zal er een magnetisch veld ontstaan waardoor de load circuit ofwel opent ofwel sluit. Afhankelijk of de Relais Normal Open (NO) of Normal Closed (NC) is.
+
+
 ### Deelvraag 4
 
 Op welke wijze kun je een relais aansturen met een microcontroller?
