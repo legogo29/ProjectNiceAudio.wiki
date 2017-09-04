@@ -5,5 +5,4 @@ In dit project word er gewerkt aan de analyse, het ontwerpen en de realisatie va
 Voor dit project wordt deze voorzien van code, maar voordat hij van code kan voorzien worden zal deze eerst geschreven moeten worden. Dit zal gedaan worden in de programmeertaal C, C is een imperatieve programmeertaal  die gebaseerd is op de programmeertaal B.
 
 ## Het doel van het project
-
 wordt vervolgd
