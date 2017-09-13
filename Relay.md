@@ -46,3 +46,4 @@ I = V / R
 I = 5000 mV / 180 000 mΩ
 I = 0.0278 milliampère
 ```
+De microcontroller kan gegarandeerd de load circuit van de relais bekrachtigen.
