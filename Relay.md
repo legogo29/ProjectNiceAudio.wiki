@@ -42,5 +42,7 @@ Het allereerste en wellicht het belangrijkste is de spoel in de control circuit 
 
 Op de [website van Microchip](http://www.microchip.com/wwwproducts/en/PIC16F887 "PIC16F887 features") onder het kopje "Features" staat dat een I/O pin maximaal 25 milliampère kan leveren.
 ```math
-c = a + b
+I = V / R
+I = 5000 mV / 180 000 mΩ
+I = 0,0278 milliampère
 ```
