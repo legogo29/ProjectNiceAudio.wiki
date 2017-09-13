@@ -15,7 +15,7 @@ Door een kleine stroom door de pin van de control circuit te laten lopen zal er 
 
 Figuur 1 - De werking van de relais.
 
-In figuur 1 is ook te zien dat wanneer er geen stroom door de control circuit loopt (van pin 1 naar 4) de relais al gesloten is. Dit noemen we een Normally Closed(ND) relais. Als de schakelaar open zou zijn en er geen stroom loopt door de control circuit noemen we het een Normally Open (NO) relais
+In figuur 1 is ook te zien dat wanneer er geen stroom door de control circuit loopt (van pin 1 naar 4) de relais al gesloten is. Dit noemen we een Normally Closed(NC) relais. Als de schakelaar open zou zijn en er geen stroom loopt door de control circuit noemen we het een Normally Open (NO) relais
 
 ___
 
@@ -37,3 +37,5 @@ te zetten?  Waarom?  Welke weerstandswaarden moeten R1 t/m R4 hebben in Figuur 2
 
 Om deze deelvraag te beantwoorden is de [datasheet](https://bb.inholland.nl/bbcswebdav/pid-124803-dt-content-rid-274212_1/courses/TOI-ALK-TI-2017-05-004/Relais_RY_05W_K.pdf "Datasheet relais duits") van essentieel belang. 
 In deelvraag 3 wordt al uitgebreid verteld hoe de relais werkt. 
+
+Het allereerste en wellicht het belangrijkste is de spoel in de control circuit een magnetisch veld laten creëren om zo de toestand van de relais naar wens aan te kunnen passen. De stroom moet uiteraard begrensd worden. Omdat 
