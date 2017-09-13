@@ -44,5 +44,5 @@ Op de [website van Microchip](http://www.microchip.com/wwwproducts/en/PIC16F887 
 ```math
 I = V / R
 I = 5000 mV / 180 000 mΩ
-I = 0,0278 milliampère
+I = 0.0278 milliampère
 ```
