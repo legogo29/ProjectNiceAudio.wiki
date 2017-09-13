@@ -26,4 +26,6 @@ beschrijft, en dat je laat zien dat het mogelijk is om met programmacode de digi
 bitjes om te zetten naar een input-stand (standen zijn:  1, 2, 3 en 4).
 
 ![Rotary encoder time diagram](https://upload.wikimedia.org/wikipedia/commons/6/68/Quadrature_Diagram.svg "Different possibilities in a time diagram")
+Figuur 3 - Een tijddiagram van een rotary encoder met verschillende combinaties op lijn A en B
+
 [Bron](http://www.automatic-rock.nl/een-rotary-encoder-uitlezen-met-een-pic/)
