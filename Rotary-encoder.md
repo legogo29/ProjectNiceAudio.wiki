@@ -16,6 +16,8 @@ Figuur 1
 ![blokgolf van rotaryencoder](img/rotaryencoderblokgolf.png)
 Figuur 2
 
+___
+
 ### Deelvraag 2
 > Op welke manier kan een microcontroller uit de data van een rotary encoder de stand
 van de draaiknop bepalen?
