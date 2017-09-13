@@ -46,6 +46,6 @@ I = V / R
 I = 5 V / 165 Ω
 I = 0.0303 A
 ```
-De spoel trekt dus 30 mA, dit is te veel voor de microcontroller, dus word er een transistor gebruikt zodat er geen hoge stroom door de microcontroller hoeft te gaan.
+De spoel trekt dus 30 mA, dit is te veel voor de microcontroller, dus wordt er een transistor gebruikt zodat er geen hoge stroom door de microcontroller hoeft te gaan.
 
 De microcontroller kan gegarandeerd de load circuit van de relais bekrachtigen.
