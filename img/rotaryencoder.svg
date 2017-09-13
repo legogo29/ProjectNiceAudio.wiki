@@ -15,7 +15,10 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.91 r13725"
-   sodipodi:docname="rotaryencoder.svg">
+   sodipodi:docname="rotaryencoder.svg"
+   inkscape:export-filename="/home/tim/Documents/ProjectNiceAudio.wiki/img/rotaryencoder.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90">
   <sodipodi:namedview
      id="base"
      pagecolor="#ffffff"
@@ -23,9 +26,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="7.919596"
-     inkscape:cx="423.04557"
-     inkscape:cy="719.63586"
+     inkscape:zoom="1.979899"
+     inkscape:cx="297.12319"
+     inkscape:cy="753.67283"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -49,35 +52,40 @@
     </rdf:RDF>
   </metadata>
   <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2"
+     style="display:inline">
+    <circle
+       cy="325.55722"
+       cx="318.70337"
+       id="path3336"
+       style="fill:#999999;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"
+       r="177.282" />
+    <circle
+       cy="324.2948"
+       cx="319.96576"
+       id="path3342"
+       style="fill:#ffd42a;stroke:none;stroke-width:1.01133716;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0"
+       r="147.224" />
+    <path
+       id="path4685"
+       style="fill:#999999;fill-opacity:1;stroke:none;stroke-width:0.6488142;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 442.5459,308.82718 22.5426,-3.00896 2.29632,-0.0347 25.95599,8.49838 0,22.19788 -25.95599,8.49839 -2.29632,-0.0348 -22.5426,-3.00895 -8.33839,31.1193 21.02693,8.66547 2.00606,1.11808 18.22935,20.3378 -11.09895,19.22394 -26.72774,-5.61818 -1.97129,-1.17826 -18.01799,-13.87712 -22.78091,22.78091 13.87711,18.018 1.17826,1.97128 5.61819,26.72774 -19.22394,11.09896 -20.33781,-18.22936 -1.11807,-2.00606 -8.66547,-21.02693 -31.1193,8.33839 3.00895,22.5426 0.0347,2.29632 -8.49839,25.95599 -22.19788,0 -8.49839,-25.95599 0.0347,-2.29632 3.00895,-22.5426 -31.1193,-8.33839 -8.66547,21.02693 -1.11808,2.00606 -20.3378,18.22936 -19.22394,-11.09896 5.61818,-26.72774 1.17827,-1.97128 13.87711,-18.018 -22.78091,-22.78091 -18.018,13.87712 -1.97128,1.17826 -26.72774,5.61818 -11.09896,-19.22394 18.22936,-20.3378 2.00606,-1.11808 21.02693,-8.66547 -8.33839,-31.1193 -22.5426,3.00895 -2.29632,0.0348 -25.95599,-8.49839 0,-22.19788 25.95599,-8.49838 2.29632,0.0347 22.5426,3.00896 8.33839,-31.11931 -21.02693,-8.66547 -2.00606,-1.11807 -18.22936,-20.33781 11.09896,-19.22394 26.72774,5.61819 1.97128,1.17826 18.018,13.87711 22.78091,-22.78091 -13.87711,-18.01799 -1.17827,-1.97129 -5.61818,-26.72774 19.22394,-11.09895 20.3378,18.22935 1.11808,2.00607 8.66547,21.02693 31.1193,-8.33839 -3.00895,-22.54261 -0.0347,-2.29632 8.49839,-25.95599 22.19788,0 8.49839,25.95599 -0.0347,2.29632 -3.00895,22.54261 31.1193,8.33839 8.66547,-21.02693 1.11807,-2.00607 20.33781,-18.22935 19.22394,11.09895 -5.61819,26.72774 -1.17826,1.97129 -13.87711,18.01799 22.78091,22.78091 18.01799,-13.87711 1.97129,-1.17826 26.72774,-5.61819 11.09895,19.22394 -18.22935,20.33781 -2.00606,1.11807 -21.02693,8.66547 z"
+       inkscape:connector-curvature="0" />
+  </g>
+  <g
      id="layer1"
      inkscape:groupmode="layer"
-     inkscape:label="Layer 1">
-    <ellipse
-       ry="172.231"
-       rx="177.28177"
-       cy="330.60822"
-       cx="318.70312"
-       id="path3336"
-       style="fill:#999999;stroke:none;stroke-opacity:0;fill-opacity:1"
-       inkscape:export-xdpi="90"
-       inkscape:export-ydpi="90" />
-    <ellipse
-       ry="143.436"
-       rx="147.22406"
-       cy="330.10312"
-       cx="319.96582"
-       id="path3342"
-       style="fill:#ffd42a;stroke:none;stroke-width:1.01133716;stroke-opacity:0" />
+     inkscape:label="Layer 1"
+     style="display:inline">
     <g
        id="g4683"
        inkscape:label="Gear12"
        transform="matrix(1.5722705,0,0,1.5108871,319.03314,331.19579)"
        style="fill:#999999;fill-opacity:1;stroke:none;stroke-opacity:1">
-      <path
-         id="path4685"
-         style="fill:#999999;fill-opacity:1;stroke:none;stroke-opacity:1"
-         d="m 78.87791,-10.52847 14.33759,-1.91376 1.46051,-0.0221 16.50858,5.40516 0,14.11834 -16.50858,5.40516 -1.46051,-0.0221 -14.33759,-1.91376 -5.3034,19.79256 13.37359,5.51143 1.2759,0.71112 11.59427,12.93529 -7.05918,12.22685 -16.99943,-3.57329 -1.25378,-0.7494 -11.45984,-8.82615 -14.48916,14.48916 8.82615,11.45984 0.7494,1.25378 3.57329,16.99943 L 49.47887,99.81827 36.54358,88.224 35.83246,86.9481 30.32103,73.57451 l -19.79256,5.3034 1.91376,14.33759 0.0221,1.46051 -5.40516,16.50858 -14.11834,0 -5.40516,-16.50858 0.0221,-1.46051 1.91376,-14.33759 -19.79256,-5.3034 -5.51143,13.37359 -0.71112,1.2759 -12.93529,11.59427 -12.22685,-7.05918 3.57329,-16.99943 0.7494,-1.25378 8.82615,-11.45984 -14.48916,-14.48916 -11.45984,8.82615 -1.25378,0.7494 -16.99943,3.57329 -7.05918,-12.22685 11.59427,-12.93529 1.2759,-0.71112 13.37359,-5.51143 -5.3034,-19.79256 -14.33759,1.91376 -1.46051,0.0221 -16.50858,-5.40516 0,-14.11834 16.50858,-5.40516 1.46051,0.0221 14.33759,1.91376 5.3034,-19.79256 -13.37359,-5.51143 -1.2759,-0.71112 -11.59427,-12.93529 7.05918,-12.22685 16.99943,3.57329 1.25378,0.7494 11.45984,8.82615 14.48916,-14.48916 -8.82615,-11.45984 -0.7494,-1.25378 -3.57329,-16.99943 12.22685,-7.05918 12.93529,11.59427 0.71112,1.2759 5.51143,13.37359 19.79256,-5.3034 -1.91376,-14.33759 -0.0221,-1.46051 5.40516,-16.50858 14.11834,0 5.40516,16.50858 -0.0221,1.46051 -1.91376,14.33759 19.79256,5.3034 5.51143,-13.37359 0.71112,-1.2759 12.93529,-11.59427 12.22685,7.05918 -3.57329,16.99943 -0.7494,1.25378 -8.82615,11.45984 14.48916,14.48916 11.45984,-8.82615 1.25378,-0.7494 16.99943,-3.57329 7.05918,12.22685 -11.59427,12.93529 -1.2759,0.71112 -13.37359,5.51143 z"
-         inkscape:connector-curvature="0" />
       <circle
          id="path4687"
          style="fill:#999999;fill-opacity:1;stroke:none;stroke-opacity:1"
@@ -88,52 +96,54 @@
     <ellipse
        ry="4.5400305"
        rx="4.2874761"
-       cy="322.52704"
-       cx="454.56863"
+       cy="316.46616"
+       cx="453.05341"
        id="path3342-5"
-       style="fill:#ff6600;stroke:none;stroke-width:1.01133716;stroke-opacity:0" />
+       style="fill:#3773ee;fill-opacity:1;stroke:none;stroke-width:1.01133716;stroke-opacity:0" />
     <ellipse
        ry="4.5400305"
        rx="4.2874761"
-       cy="337.67929"
-       cx="454.56863"
+       cy="333.6387"
+       cx="453.55847"
        id="path3342-5-3"
-       style="fill:#ff6600;stroke:none;stroke-width:1.01133716;stroke-opacity:0" />
+       style="fill:#ff8415;fill-opacity:1;stroke:none;stroke-width:1.01133716;stroke-opacity:0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:15px;line-height:100%;font-family:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#803300;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="474.22144"
-       y="323.42355"
+       y="318.3728"
        id="text4140"
        sodipodi:linespacing="100%"><tspan
          sodipodi:role="line"
          id="tspan4142"
          x="474.22144"
-         y="323.42355"
+         y="318.3728"
          style="font-size:22.5px">A</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:15px;line-height:100%;font-family:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#803300;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="472.70792"
-       y="352.09259"
+       y="347.04184"
        id="text4140-3"
        sodipodi:linespacing="100%"><tspan
          sodipodi:role="line"
          id="tspan4162"
          x="472.70792"
-         y="352.09259"
+         y="347.04184"
          style="font-size:22.5px">B</tspan></text>
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#803300;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
-       d="m 459.82433,339.31059 c 1.12079,0.266 12.85916,3.76657 12.85916,3.76657 z"
+       style="fill:none;fill-rule:evenodd;stroke:#803300;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 459.82433,334.25983 c 1.12079,0.266 12.85916,3.76657 12.85916,3.76657 z"
        id="path4164"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccc" />
     <path
        style="fill:#552200;fill-rule:evenodd;stroke:#803300;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 460.54275,319.80613 13.03072,-3.35659 z"
+       d="m 460.54275,314.75537 13.03072,-3.35659 z"
        id="path4166"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccc" />
+       sodipodi:nodetypes="ccc"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
   </g>
 </svg>
