@@ -39,3 +39,8 @@ Om deze deelvraag te beantwoorden is de [datasheet](https://bb.inholland.nl/bbcs
 In deelvraag 3 wordt al uitgebreid verteld hoe de relais werkt. 
 
 Het allereerste en wellicht het belangrijkste is de spoel in de control circuit een magnetisch veld te laten creëren om zo de toestand van de relais naar wens aan te kunnen passen. De stroom moet uiteraard begrensd worden. De bron waarop de microcontroller en de relais op aangesloten zijn kan een spanningsveld van 5 volt leveren. In de datasheet vinden we onder het kopje "MAGNETSYSTEM" terug dat er een spoelweerstand van 165 ohm nodig is met een tolerantie van 10%. Als we rekening houden met de [E12 reeks](https://nl.wikipedia.org/wiki/E-reeks#/media/File:E12_series_10%25_tolerance.png "Grafiek E12 reeks") zouden we er verstandig aan doen om een weerstandswaarde van 180 ohm te kiezen.
+
+Op de [website van Microchip](http://www.microchip.com/wwwproducts/en/PIC16F887 "PIC16F887 features") onder het kopje "Features" staat dat een I/O pin maximaal 25 milliampère kan leveren.
+```math
+c = a + b
+```
