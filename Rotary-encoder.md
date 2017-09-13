@@ -8,8 +8,13 @@ ervan getuigen dat je diep hebt gegraven om de precieze werking te doorgronden. 
 antwoord is dus omvattender dan de beschrijving van de rotary encoder die opgenomen
 is in deze opdrachtomschrijving.
 
+Wanneer een rotary encoder gedraait wordt, schuiven contacten A en B (zie figuur 1) over de contacten op de encoder (de gele vlakken in figuur 1). Hierbij word een blokgolf gevormd zoals te zien is in figuur 2, waar de blauwe lijn contact A is en de oranje lijn B bij een beweging met de klok mee.
+
 ![binnenkant van een rotary encoder](img/rotaryencoder.png)
-Hoe een rotary encoder er van binnen uitziet
+Figuur 1
+
+![blokgolf van rotaryencoder](img/rotaryencoderblokgolf.png)
+Figuur 2
 
 ### Deelvraag 2
 > Op welke manier kan een microcontroller uit de data van een rotary encoder de stand
