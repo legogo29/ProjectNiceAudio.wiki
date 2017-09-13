@@ -25,5 +25,5 @@ Denk er bij deze deelvraag om dat je de data die een rotary encoder genereert go
 beschrijft, en dat je laat zien dat het mogelijk is om met programmacode de digitale
 bitjes om te zetten naar een input-stand (standen zijn:  1, 2, 3 en 4).
 
-[Rotary encoder time diagram](https://upload.wikimedia.org/wikipedia/commons/6/68/Quadrature_Diagram.svg "Different possibilities in a time diagram")
+![Rotary encoder time diagram](https://upload.wikimedia.org/wikipedia/commons/6/68/Quadrature_Diagram.svg "Different possibilities in a time diagram")
 [Bron](http://www.automatic-rock.nl/een-rotary-encoder-uitlezen-met-een-pic/)
