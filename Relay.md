@@ -35,5 +35,5 @@ te zetten.  Moet je de uitgang nu hoog of laag maken om het relais aan
 te zetten?  Waarom?  Welke weerstandswaarden moeten R1 t/m R4 hebben in Figuur 2
 (bepalen o.b.v.  gevonden waarden in datasheets)?
 
-Om deze deelvraag te beantwoorden is de [datasheet](https://bb.inholland.nl/bbcswebdav/pid-124803-dt-content-rid-274212_1/courses/TOI-ALK-TI-2017-05-004/Relais_RY_05W_K.pdf "Datasheet relais") van essentieel belang. 
-In
+Om deze deelvraag te beantwoorden is de [datasheet](https://bb.inholland.nl/bbcswebdav/pid-124803-dt-content-rid-274212_1/courses/TOI-ALK-TI-2017-05-004/Relais_RY_05W_K.pdf "Datasheet relais duits") en de [datasheet](https://www.fujitsu.com/downloads/MICRO/fcai/relays/ry.pdf "Datasheet relais engels") van essentieel belang. 
+In deelvraag 3 wordt al uitgebreid verteld hoe de relais werkt. 
