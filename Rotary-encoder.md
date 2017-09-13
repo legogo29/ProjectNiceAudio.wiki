@@ -16,8 +16,12 @@ Figuur 1
 ![blokgolf van rotaryencoder met de klok mee](img/rotaryencoderblokgolf.png)
 Figuur 2
 
+<<<<<<< HEAD
 ![blokgolf van rotaryencoder tegen de klok in](img/rotaryencoderblokgolfr.png)
 Figuur 3
+=======
+___
+>>>>>>> a152e51c2788cb7d70c75194f2671f147a7c961c
 
 ### Deelvraag 2
 > Op welke manier kan een microcontroller uit de data van een rotary encoder de stand
@@ -26,6 +30,15 @@ Denk er bij deze deelvraag om dat je de data die een rotary encoder genereert go
 beschrijft, en dat je laat zien dat het mogelijk is om met programmacode de digitale
 bitjes om te zetten naar een input-stand (standen zijn:  1, 2, 3 en 4).
 
+<<<<<<< HEAD
 ### Bronnen
 
 http://howtomechatronics.com/tutorials/arduino/rotary-encoder-works-use-arduino/
+=======
+
+
+![Rotary encoder time diagram](https://upload.wikimedia.org/wikipedia/commons/6/68/Quadrature_Diagram.svg "Different possibilities in a time diagram")
+Figuur 3
+
+[Bron](http://www.automatic-rock.nl/een-rotary-encoder-uitlezen-met-een-pic/)
+>>>>>>> a152e51c2788cb7d70c75194f2671f147a7c961c
