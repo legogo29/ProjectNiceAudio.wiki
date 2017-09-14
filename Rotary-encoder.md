@@ -26,7 +26,21 @@ Denk er bij deze deelvraag om dat je de data die een rotary encoder genereert go
 beschrijft, en dat je laat zien dat het mogelijk is om met programmacode de digitale
 bitjes om te zetten naar een input-stand (standen zijn:  1, 2, 3 en 4).
 
-In de microcontroller moet op de verandering van een van de pinnen reageren met behulp van een interupt, en er moet onthouden worden wat de staat van beide pinnen is. Wanneer pin A laag word, en pin B hoog is, word de rotary encoder met de klok mee gedraait. Wanneer pin A laag word en pin B laag is, word de rotary encoder tegen de klok in gedraait.
+In de microcontroller moet op de verandering van een van de pinnen gereageerd worden  met behulp van een Interupt On Change (IOC). Belangrijk bij het softwarematig selecteren welke input er versterkt moet worden is het van belang om de volgende gegevens paraat te hebben:
+* De huidige transistor die openstaat
+* De vorige direction van de rotary encoder
+* De huidige direction van de rotary encoder
+
+Voor het bepalen of de rotary encoder naar links of naar rechts gedraaid werd moeten we naar het volgende kijken.
+* Als de interupt functie in gang gezet wordt en pin a dus LAAG is en pin b is HOOG, dan draaide de rotary encoder naar links.
+* Als de interupt functie in gang gezet wordt en pin a dus LAAG is en pin b is LAAG, dan draaide de rotary encoder naar rechts.
+
+We moeten enkel letten op de volgende situaties die kunnen optreden bij het bewerken van de inputs en de daarbij behorende richting van de rotary encoder
+* Als Q4 HOOG is en de rotary encoder de volgende ingang wilt versterken, moeten we naar Q1.
+* Als Q1 HOOG is en de rotary encoder de vorige ingang wilt versterken, moeten we terug naar Q4.
+
+In elke andere situatie kan de ingangspoort simpel verhoogt of verlaagt worden met 1.
+De
 
 ### Bronnen
 
