@@ -26,12 +26,14 @@ Denk er bij deze deelvraag om dat je de data die een rotary encoder genereert go
 beschrijft, en dat je laat zien dat het mogelijk is om met programmacode de digitale
 bitjes om te zetten naar een input-stand (standen zijn:  1, 2, 3 en 4).
 
+In de microcontroller moet op de verandering van een van de pinnen reageren met behulp van een interupt, en er moet onthouden worden wat de staat van beide pinnen is. Wanneer pin A laag word, en pin B hoog is, word de rotary encoder met de klok mee gedraait. Wanneer pin A laag word en pin B laag is, word de rotary encoder tegen de klok in gedraait.
+
 ### Bronnen
 
 http://howtomechatronics.com/tutorials/arduino/rotary-encoder-works-use-arduino/
 
 
 ![Rotary encoder time diagram](https://upload.wikimedia.org/wikipedia/commons/6/68/Quadrature_Diagram.svg "Different possibilities in a time diagram")
-Figuur 4
+Figuur 4 heeft pull down, het ontwerp waar wij mee werken heeft een pullup
 
 [Bron](http://www.automatic-rock.nl/een-rotary-encoder-uitlezen-met-een-pic/)
