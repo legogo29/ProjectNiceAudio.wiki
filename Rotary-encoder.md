@@ -39,8 +39,8 @@ We moeten enkel letten op de volgende situaties die kunnen optreden bij het bewe
 * Als Q4 HOOG is en de rotary encoder de volgende ingang wilt versterken, moeten we naar Q1.
 * Als Q1 HOOG is en de rotary encoder de vorige ingang wilt versterken, moeten we terug naar Q4.
 
-In elke andere situatie kan de ingangspoort simpel verhoogt of verlaagt worden met 1.
-De
+In elke andere situatie kan de ingangspoort simpel verhoogt of verlaagt worden met 1 afhankelijk van de richting van de rotary encoder.
+Bij een softwarematige verandering moet niet vergeten worden dat er enkel 1 input geselecteerd mag worden. Dit betekent dat er enkel 1 transistor in saturatie mag zijn. Bij een verandering moet de vorige transistor in cut-off en de huidige transistor in saturatie.
 
 ### Bronnen
 
