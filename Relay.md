@@ -11,7 +11,7 @@ deze opdrachtomschrijving.
 Een relais is een op afstand bestuurbare elektronische schakelaar. In de relais onderscheidt men twee circuits; de control circuit en een load circuit.
 Door een kleine stroom door de pin van de control circuit te laten lopen zal er een magnetisch veld ontstaan waardoor de load circuit ofwel opent ofwel sluit (figuur 1).
 
-![Relais](/img/relais.png)
+![Relais](img/relais.png)
 
 Figuur 1 - De werking van de relais.
 
